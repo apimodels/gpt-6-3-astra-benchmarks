@@ -1,5 +1,7 @@
 # GPT-6.3 Astra Independent Benchmarks, Per-Task Cost Calculator & Multi-Model Conductor Kit (2026)
 
+> 🎬 **New: [23 Real-World 3D Blender, Beethoven Sonata & 6h C++ GPU Renderer Video Showcase →](https://apimodels.github.io/gpt-6-3-astra-benchmarks/demos.html)** ([Full Blog Breakdown](https://apimodels.app/blog/gpt-6-3-astra-3d-blender-music-persistent-mode-demos))
+
 [English](./README.md) · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Português (BR)](./README.pt-BR.md)
 
 **Interactive Calculator (GitHub Pages):** https://apimodels.github.io/gpt-6-3-astra-benchmarks/
