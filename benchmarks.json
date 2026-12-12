@@ -1,0 +1,74 @@
+{
+  "model": "gpt-6.3-astra",
+  "releaseDate": "2026-12-11",
+  "auditDate": "2026-12-12",
+  "endpoint": "https://api.apimodels.app/v1",
+  "canonicalModelUrl": "https://apimodels.app/models/gpt-6.3-astra",
+  "docsUrl": "https://apimodels.app/docs/llm",
+  "pricingPer1MTokensUSD": {
+    "officialOpenAI": {
+      "standardUpTo272K": { "input": 8.0, "output": 40.0, "cachedInput": 0.4 },
+      "longContextOver272K": { "input": 16.0, "output": 60.0, "cachedInput": 0.8 }
+    },
+    "apimodels": {
+      "discountVsOfficialPercent": 50,
+      "standardUpTo272K": { "input": 4.0, "output": 20.0, "cachedInput": 0.2 },
+      "longContextOver272K": { "input": 8.0, "output": 30.0, "cachedInput": 0.4 },
+      "failedRequestCharge": 0.0
+    }
+  },
+  "specs": {
+    "contextWindowTokens": 1050000,
+    "maxInputTokens": 922000,
+    "maxOutputTokens": 128000,
+    "knowledgeCutoff": "2026-05-18",
+    "reasoningEffort": ["low", "medium", "high", "xhigh", "max"],
+    "verifiedApiFeatures": [
+      "/v1/chat/completions",
+      "/v1/responses",
+      "streaming_sse",
+      "parallel_function_calling",
+      "json_schema",
+      "base64_image_input",
+      "responses_web_search"
+    ]
+  },
+  "independentDeveloperEvaluations": [
+    {
+      "evaluator": "Soheil Feizi (@FeiziSoheil)",
+      "benchmark": "MergeReady-Bench (50 PR tasks across 20 OSS repos, 150 runs)",
+      "url": "https://x.com/FeiziSoheil/status/2131567934782734352",
+      "metrics": { "trustworthiness": "95%", "opus55Trustworthiness": "83%", "solveRate": "55%", "consistencyRank": 1 }
+    },
+    {
+      "evaluator": "Theo (@theo, t3.gg)",
+      "benchmark": "Multi-week coding suite & Godot / Wicked Engine 3D game migration",
+      "url": "https://x.com/theo/status/2131469258349818179",
+      "metrics": { "suiteScore": 100, "wallClock": "1h 27m", "competitorWallClock": "~3h (Opus 5.5 / Fable 5.2)", "godotPort": "~40m", "massDeletionCaveat": "<10% deleted on broad repo-half prompt" }
+    },
+    {
+      "evaluator": "Bangfa (@bangbuilds)",
+      "benchmark": "Quantitative coding score & output token consumption",
+      "url": "https://x.com/bangbuilds/status/2131597446627434570",
+      "metrics": { "astraScore": 64, "astraOutputTokens": 45000, "opus55OutputTokens": 173000, "fable52OutputTokens": 274000, "apimodelsTaskCostUSD": 3.07 }
+    },
+    {
+      "evaluator": "Tony (@EnvolDev)",
+      "benchmark": "One-shot 3D Emerald Wave physics & animation",
+      "url": "https://x.com/EnvolDev/status/2131491100104032735",
+      "metrics": { "astraListUSD": 6.73, "astraApimodelsUSD": 3.37, "fable52ListUSD": 74.26, "duration": "54m 15s" }
+    },
+    {
+      "evaluator": "Vib3Coded (@vib3coded)",
+      "benchmark": "Identical full-stack build vs GPT-6.2 Astra",
+      "url": "https://x.com/vib3coded/status/2131507606032433619",
+      "metrics": { "astraMinutes": 16, "astra62Minutes": 33, "speedup": "2.1x", "costReductionVs62": "2.25x", "apimodelsTaskCostUSD": 3.28 }
+    },
+    {
+      "evaluator": "Codez (@0xCodez)",
+      "benchmark": "Multi-model Software Factory Conductor workflow",
+      "url": "https://x.com/0xCodez/status/2131520423246311772",
+      "metrics": { "pattern": "gpt-6.3-astra conductor + gpt-6.2-sol / claude-opus-5-5 / gemini-4-neon workers" }
+    }
+  ]
+}
